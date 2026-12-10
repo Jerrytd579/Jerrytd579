@@ -1,6 +1,6 @@
 ## 👋 "Hello there!" 
 
-Throughout my academic career, I've been fortunate to work on a variety of projects that have allowed me to gain experience in different programming languages and technologies. I'm particularly proud of my work on the Happy Box Dashboard, where I was part of a team that built a web application for Happy Box, a bespoke e-commerce gifting company that creates expertly crafted gifts, sent in a few clicks. The website takes data from Happy Box’s shopify account and uses it to build a dashboard displaying data about how many gift recipients turn into customers. This enables Happy Box to more easily make business decisions based on internal purchasing data.
+Throughout my academic career, I've been fortunate to work on a variety of projects that have allowed me to gain experience in different programming languages and technologies.
 
 
 ---
@@ -46,14 +46,3 @@ Throughout my academic career, I've been fortunate to work on a variety of proje
 ![Jupyter](https://img.shields.io/static/v1?style=for-the-badge&message=Jupyter&color=F37626&logo=Jupyter&logoColor=FFFFFF&label=)
 ![Vim](https://img.shields.io/static/v1?style=for-the-badge&message=Vim&color=019733&logo=Vim&logoColor=FFFFFF&label=)
 ![RStudio](https://img.shields.io/static/v1?style=for-the-badge&message=rstudio&color=75AADB&logo=rstudio&logoColor=FFFFFF&label=)
-
-<!---
-Jerrytd579/Jerrytd579 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
----
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=jerrytd579&layout=compact&theme=dark&hide_border=true)
-
-![Jerry's github stats](https://github-readme-stats.vercel.app/api?username=jerrytd579&show_icons=true&hide_border=true&theme=dark)
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=jerrytd579)](https://github.com/jerrytd579/github-profile-trophy)
