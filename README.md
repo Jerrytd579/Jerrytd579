@@ -6,6 +6,8 @@ Here you'll find a mix of personal and academic projects I've worked on along th
 
 ## Selected projects
 
+Our team won first place overall at DuckHacks 2019 with DuckIt, a platform for Stevens students to report and vote on campus issues.
+
 ### [Slashplayed Touch](https://github.com/Jerrytd579/slashplayed) · Open-source fork
 
 I merged the touch controls from [rollarz’s Slashplayed Enhanced](https://github.com/rollarz/slashplayed-enhanced) and other contributors’ fixes into my fork of the latest version of [paulstraw’s Slashplayed](https://github.com/paulstraw/slashplayed).
