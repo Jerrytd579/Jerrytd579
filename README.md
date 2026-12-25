@@ -17,9 +17,6 @@ I integrated touch controls from [Slashplayed Enhanced](https://github.com/rolla
 
 For a team hackathon project on bias in social media, I [built a Python tool](https://github.com/Jerrytd579/Duckhacks-Social-Good/commit/71f56d16bf8e6d280bba7de521994b214655d28d) that used Tweepy to collect tweets for our classifier's training dataset.
 
-### [My First Game](https://github.com/Jerrytd579/My-First-Game)
-
-I built a 2D dungeon game in Godot. I wrote [shared logic for players and enemies](https://github.com/Jerrytd579/My-First-Game/blob/master/engine/entity.gd) to handle movement, animation, and damage, then added health pickups and doors that require keys.
 
 ## Selected coursework
 
