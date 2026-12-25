@@ -33,8 +33,8 @@ For a team hackathon project on bias in social media, I [built a Python tool](ht
 
 ### Web development and testing
 
-- **Book catalog and reviews API (Node.js, Express, MongoDB)** - I built REST endpoints for books and reviews, including full and partial updates to book records. I validated request data and returned distinct HTTP errors for invalid input and missing records.
-- **TV show search (JavaScript, Express, Handlebars, jQuery)** - I built two interfaces using the TVmaze API. One renders search results on the server with Handlebars. The other uses AJAX to load results and show details without reloading the page.
+- **Stevens Esports Dashboard (Node.js, Express, MongoDB)** - Our team built a dashboard for managing team rosters and match schedules. I wrote MongoDB functions to look up players and record their positions, starter status, and captain roles.
+- **HeaReal (Node.js, Express, Redis, Last.fm)** - Our team built a social app for sharing and discovering music. I wrote API routes to look up tracks, albums, and artists on Last.fm and added Redis caching for repeat album and artist requests.
 - **Web authentication (Node.js, Express, bcrypt)** - I built a login flow that checks passwords against stored hashes, restricts access to a private page, and ends the session on logout.
 - **Family tree validation (Python, unittest)** - I contributed automated checks to a team project that reads GEDCOM family records. My tests flag inconsistent dates, such as a marriage recorded before a person’s birth.
 
