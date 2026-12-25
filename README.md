@@ -1,4 +1,4 @@
-# Hi, I'm Jerry Cheng 👋
+# Hi, I'm Jerry! 👋
 
 Software engineer interested in backend development, distributed systems, and performance engineering.
 I enjoy building things, solving problems, and exploring new technologies.
