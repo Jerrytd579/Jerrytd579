@@ -36,6 +36,10 @@ For a team hackathon project on bias in social media, I [built a Python tool](ht
 - **Web authentication (Node.js, Express, bcrypt)** - I built a login flow that checks passwords against stored hashes, restricts access to a private page, and ends the session on logout.
 - **Family tree validation (Python, unittest)** - I contributed automated checks to a team project that reads GEDCOM family records. My tests flag inconsistent dates, such as a marriage recorded before a person’s birth.
 
+### Agent-based modeling
+
+- **Battle of Hastings simulation (NetLogo)** - I worked with a team to model the battle through the actions of individual units. I focused on debugging how units behave during a feigned retreat, a maneuver intended to draw opponents out of formation.
+
 > Contact me for a project walkthrough or to request materials I can share under the course policies.
 
 ## Technologies
