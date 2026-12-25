@@ -6,12 +6,9 @@ Here you'll find a mix of personal and academic projects I've worked on along th
 
 ## Selected projects
 
-### [Slashplayed Touch](https://github.com/Jerrytd579/slashplayed)
+### [Slashplayed Touch](https://github.com/Jerrytd579/slashplayed) · Open-source fork
 
-I integrated touch controls from [Slashplayed Enhanced](https://github.com/rollarz/slashplayed-enhanced) into my fork of [Slashplayed](https://github.com/paulstraw/slashplayed) so players can control World of Warcraft on an iPhone or iPad.
-
-- [Fixed a camera jump](https://github.com/Jerrytd579/slashplayed/commit/c5224737b986bcdf7659851392d45c02c394eaaa) that happened when the game recentered the cursor between touches.
-- [Automated the Windows build](https://github.com/Jerrytd579/slashplayed/blob/main/.github/workflows/windows-touch.yml) with GitHub Actions to test the companion app and package a portable installer.
+I merged the touch controls from [rollarz’s Slashplayed Enhanced](https://github.com/rollarz/slashplayed-enhanced) and other contributors’ fixes into my fork of the latest version of [paulstraw’s Slashplayed](https://github.com/paulstraw/slashplayed).
 
 ### [DuckHacks Social Good](https://github.com/Jerrytd579/Duckhacks-Social-Good)
 
@@ -54,7 +51,7 @@ I contributed to the initial interface mockup, prototyped Shopify API requests, 
 
 | Area | Skills and technologies |
 | --- | --- |
-| Languages | Python, JavaScript, C++, C, Java, C#, Objective-C, Erlang, Bash |
+| Languages | Python, JavaScript, C++, C, Java, C#, Erlang, Bash |
 | Backend & APIs | Node.js, Express, REST, GraphQL, gRPC, Protocol Buffers |
 | Frontend | React, Next.js |
 | Databases & caching | PostgreSQL, MongoDB, Redis |
