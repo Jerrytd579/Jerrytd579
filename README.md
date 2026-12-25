@@ -1,6 +1,8 @@
 # Hi, I'm Jerry Cheng 👋
 
 Software engineer interested in backend development, distributed systems, and performance engineering.
+I enjoy building things, solving problems, and exploring new technologies.
+Here you'll find a mix of personal and academic projects I've worked on along the way.
 
 ## Selected projects
 
