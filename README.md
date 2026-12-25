@@ -31,8 +31,10 @@ For a team hackathon project on bias in social media, I [built a Python tool](ht
 - **Multi-room chat server (Erlang)** - I used message passing to coordinate separate chatroom processes. The server rejects duplicate nicknames and propagates name changes to every room a user has joined.
 - **TCP chat client (C, POSIX sockets)** - I co-developed a terminal client that uses `select()` to monitor keyboard input and the network socket, so incoming messages appear while the user types.
 
-### Application development and testing
+### Web development and testing
 
+- **Book catalog and reviews API (Node.js, Express, MongoDB)** - I built REST endpoints for books and reviews, including full and partial updates to book records. I validated request data and returned distinct HTTP errors for invalid input and missing records.
+- **TV show search (JavaScript, Express, Handlebars, jQuery)** - I built two interfaces using the TVmaze API. One renders search results on the server with Handlebars. The other uses AJAX to load results and show details without reloading the page.
 - **Web authentication (Node.js, Express, bcrypt)** - I built a login flow that checks passwords against stored hashes, restricts access to a private page, and ends the session on logout.
 - **Family tree validation (Python, unittest)** - I contributed automated checks to a team project that reads GEDCOM family records. My tests flag inconsistent dates, such as a marriage recorded before a person’s birth.
 
