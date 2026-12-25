@@ -21,9 +21,9 @@ I built a 2D dungeon game in Godot. I wrote [shared logic for players and enemie
 
 ## Selected coursework
 
-- **Distributed file system (C++, gRPC, Protocol Buffers)** — I implemented file transfers and asynchronous updates across clients. Per-file write locks coordinate competing writers, and checksum comparisons avoid redundant transfers.
-- **Virtual machine memory scheduler (C, libvirt)** — I built a scheduler that monitors memory use across virtual machines and adjusts each guest’s allocation while keeping memory in reserve for the host.
-- **Parallel computing (C, OpenMP, MPI)** — I implemented and benchmarked synchronization barriers for threads and processes, then combined both approaches to coordinate work across machines.
+- **Distributed file system (C++, gRPC, Protocol Buffers)** - I implemented file transfers and asynchronous updates across clients. Per-file write locks coordinate competing writers, and checksum comparisons avoid redundant transfers.
+- **Virtual machine memory scheduler (C, libvirt)** - I built a scheduler that monitors memory use across virtual machines and adjusts each guest’s allocation while keeping memory in reserve for the host.
+- **Parallel computing (C, OpenMP, MPI)** - I implemented and benchmarked synchronization barriers for threads and processes, then combined both approaches to coordinate work across machines.
 
 > Contact me for a project walkthrough or to request materials I can share under the course policies.
 
