@@ -20,6 +20,12 @@ For a team hackathon project on bias in social media, I [built a Python tool](ht
 
 ## Selected coursework
 
+### Happybox Dashboard · Senior design project
+
+Our four-person team built a dashboard for Happybox to track conversion rates using Shopify order data. Users can select a date range and compare conversions across time intervals, such as 30 and 60 days.
+
+I contributed to the initial interface mockup, prototyped Shopify API requests, and helped connect the order processing backend to the React and Next.js dashboard.
+
 ### Systems and parallel computing
 
 - **Distributed file system (C++, gRPC, Protocol Buffers)** - I implemented file transfers and asynchronous updates across clients. Per-file write locks coordinate competing writers, and checksum comparisons avoid redundant transfers.
