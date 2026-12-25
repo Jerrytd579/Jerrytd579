@@ -20,9 +20,21 @@ For a team hackathon project on bias in social media, I [built a Python tool](ht
 
 ## Selected coursework
 
+### Systems and parallel computing
+
 - **Distributed file system (C++, gRPC, Protocol Buffers)** - I implemented file transfers and asynchronous updates across clients. Per-file write locks coordinate competing writers, and checksum comparisons avoid redundant transfers.
 - **Virtual machine memory scheduler (C, libvirt)** - I built a scheduler that monitors memory use across virtual machines and adjusts each guest’s allocation while keeping memory in reserve for the host.
 - **Parallel computing (C, OpenMP, MPI)** - I implemented and benchmarked synchronization barriers for threads and processes, then combined both approaches to coordinate work across machines.
+
+### Networking and concurrency
+
+- **Multi-room chat server (Erlang)** - I used message passing to coordinate separate chatroom processes. The server rejects duplicate nicknames and propagates name changes to every room a user has joined.
+- **TCP chat client (C, POSIX sockets)** - I co-developed a terminal client that uses `select()` to monitor keyboard input and the network socket, so incoming messages appear while the user types.
+
+### Application development and testing
+
+- **Web authentication (Node.js, Express, bcrypt)** - I built a login flow that checks passwords against stored hashes, restricts access to a private page, and ends the session on logout.
+- **Family tree validation (Python, unittest)** - I contributed automated checks to a team project that reads GEDCOM family records. My tests flag inconsistent dates, such as a marriage recorded before a person’s birth.
 
 > Contact me for a project walkthrough or to request materials I can share under the course policies.
 
