@@ -1,6 +1,6 @@
 # Hi, I'm Jerry Cheng 👋
 
-I'm a software engineer interested in backend development and distributed systems. In my spare time, I build games and work on open-source tools that make them easier to play across devices.
+Software engineer interested in backend development, distributed systems, and performance engineering.
 
 ## Selected projects
 
