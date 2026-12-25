@@ -1,32 +1,26 @@
-## 👋 Hello there!
+# Hi, I'm Jerry Cheng 👋
 
-I enjoy building things, solving problems, and exploring new technologies.
-Here you'll find a mix of personal and academic projects I've worked on along the way.
+I'm a software engineer interested in backend development and distributed systems. In my spare time, I build games and work on open-source tools that make them easier to play across devices.
 
-### Languages
+## Selected projects
 
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-121011?style=flat-square&logo=gnubash&logoColor=white)
+### [Slashplayed Touch](https://github.com/Jerrytd579/slashplayed)
 
-### Frameworks & Tools
+I integrated touch controls from [Slashplayed Enhanced](https://github.com/rollarz/slashplayed-enhanced) into my fork of [Slashplayed](https://github.com/paulstraw/slashplayed) so players can control World of Warcraft on an iPhone or iPad.
 
-![React](https://img.shields.io/badge/React-222222?style=flat-square&logo=react)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express)
-![Apollo GraphQL](https://img.shields.io/badge/Apollo_GraphQL-311C87?style=flat-square&logo=apollographql)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
+- [Fixed a camera jump](https://github.com/Jerrytd579/slashplayed/commit/c5224737b986bcdf7659851392d45c02c394eaaa) that happened when the game recentered the cursor between touches.
+- [Automated the Windows build](https://github.com/Jerrytd579/slashplayed/blob/main/.github/workflows/windows-touch.yml) with GitHub Actions to test the companion app and package a portable installer.
 
-### Databases
+### [DuckHacks Social Good](https://github.com/Jerrytd579/Duckhacks-Social-Good)
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square)
+For a team hackathon project on bias in social media, I [built a Python tool](https://github.com/Jerrytd579/Duckhacks-Social-Good/commit/71f56d16bf8e6d280bba7de521994b214655d28d) that used Tweepy to collect tweets for our classifier's training dataset.
+
+### [My First Game](https://github.com/Jerrytd579/My-First-Game)
+
+I built a 2D dungeon game in Godot. I wrote [shared logic for players and enemies](https://github.com/Jerrytd579/My-First-Game/blob/master/engine/entity.gd) to handle movement, animation, and damage, then added health pickups and doors that require keys.
+
+## Technologies
+
+**Languages** · C, C++, C#, Java, Python, Bash  
+**Web & data** · React, Node.js, Express, GraphQL, PostgreSQL, MongoDB, Redis  
+**Tools & platforms** · Git, GitHub Actions, Docker, Azure, Linux, Godot
