@@ -50,8 +50,14 @@ I contributed to the initial interface mockup, prototyped Shopify API requests, 
 
 > Contact me for a project walkthrough or to request materials I can share under the course policies.
 
-## Technologies
+## Technical skills
 
-**Languages** · C, C++, C#, Java, Python, Bash  
-**Web & data** · React, Node.js, Express, GraphQL, PostgreSQL, MongoDB, Redis  
-**Tools & platforms** · Git, GitHub Actions, Docker, Azure, Linux, Godot
+| Area | Skills and technologies |
+| --- | --- |
+| Languages | Python, JavaScript, C++, C, Java, C#, Objective-C, Erlang, Bash |
+| Backend & APIs | Node.js, Express, REST, GraphQL, gRPC, Protocol Buffers |
+| Frontend | React, Next.js |
+| Databases & caching | PostgreSQL, MongoDB, Redis |
+| Systems & networking | Linux, TCP sockets, concurrent programming, OpenMP, MPI, libvirt |
+| Testing & delivery | Unit testing (Python unittest, JUnit), performance benchmarking, Git, GitHub Actions, Docker, Azure |
+| Modeling & game development | Agent-based modeling with NetLogo, Godot |
