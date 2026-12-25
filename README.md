@@ -6,8 +6,6 @@ Here you'll find a mix of personal and academic projects I've worked on along th
 
 ## Selected projects
 
-Our team won first place overall at DuckHacks 2019 with DuckIt, a platform for Stevens students to report and vote on campus issues.
-
 ### [Slashplayed Touch](https://github.com/Jerrytd579/slashplayed) · Open-source fork
 
 I merged the touch controls from [rollarz’s Slashplayed Enhanced](https://github.com/rollarz/slashplayed-enhanced) and other contributors’ fixes into my fork of the latest version of [paulstraw’s Slashplayed](https://github.com/paulstraw/slashplayed).
@@ -16,6 +14,9 @@ I merged the touch controls from [rollarz’s Slashplayed Enhanced](https://gith
 
 For a team hackathon project on bias in social media, I [built a Python tool](https://github.com/Jerrytd579/Duckhacks-Social-Good/commit/71f56d16bf8e6d280bba7de521994b214655d28d) that used Tweepy to collect tweets for our classifier's training dataset.
 
+### [DuckIt](https://github.com/adapap/duckhacks)
+
+We built DuckIt so Stevens students could report campus issues, vote on which ones to prioritize, and track how student government resolved them. Our team won first place overall at DuckHacks 2019.
 
 ## Selected coursework
 
