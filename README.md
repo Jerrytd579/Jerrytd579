@@ -12,7 +12,7 @@ I merged the touch controls from [rollarz’s Slashplayed Enhanced](https://gith
 
 ### [DuckHacks Social Good](https://github.com/Jerrytd579/Duckhacks-Social-Good)
 
-For a team hackathon project on bias in social media, I [built a Python tool](https://github.com/Jerrytd579/Duckhacks-Social-Good/commit/71f56d16bf8e6d280bba7de521994b214655d28d) that used Tweepy to collect tweets for our classifier's training dataset.
+For a team hackathon project on bias in social media, I [built a Python tool](https://github.com/Jerrytd579/Duckhacks-Social-Good/commit/71f56d16bf8e6d280bba7de521994b214655d28d) that used Tweepy to collect tweets for our classifier's training dataset. Our team won the Best in Education category.
 
 ### [DuckIt](https://github.com/adapap/duckhacks)
 
