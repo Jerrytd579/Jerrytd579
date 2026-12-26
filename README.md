@@ -14,6 +14,8 @@ An [offline simulator](https://github.com/Jerrytd579/AA-CLI/blob/main/aa_cli/sim
 
 ### [Slashplayed Touch](https://github.com/Jerrytd579/slashplayed) · Open-source fork
 
+World of Warcraft running on iOS.
+
 A version of Slashplayed with touch controls for World of Warcraft on iPhone and iPad.
 
 I merged the touch controls from [rollarz’s Slashplayed Enhanced](https://github.com/rollarz/slashplayed-enhanced) and other contributors’ fixes into my fork of the latest version of [paulstraw’s Slashplayed](https://github.com/paulstraw/slashplayed).
