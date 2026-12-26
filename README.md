@@ -43,17 +43,6 @@ A version of Slashplayed with touch controls for World of Warcraft on iPhone and
 
 I merged the touch controls from [rollarz’s Slashplayed Enhanced](https://github.com/rollarz/slashplayed-enhanced) and other contributors’ fixes into my fork of the latest version of [paulstraw’s Slashplayed](https://github.com/paulstraw/slashplayed).
 
-### [DuckHacks Social Good](https://github.com/Jerrytd579/Duckhacks-Social-Good)
-
-A web app that analyzes social media posts for signs of racial bias / injustice.
-
-I [built a Python tool](https://github.com/Jerrytd579/Duckhacks-Social-Good/commit/71f56d16bf8e6d280bba7de521994b214655d28d) that used Tweepy to collect tweets for our classifier's training dataset. Our team won the Best in Education category at the 2020 DuckHacks Hackathon for Social Good.
-
-### [DuckIt](https://github.com/adapap/duckhacks)
-
-A platform where Stevens students can report campus issues, vote on priorities, and track student government responses.
-
-Our team won first place overall at DuckHacks 2019.
 
 ## Selected coursework
 
