@@ -8,9 +8,9 @@ I'm a software engineer interested in backend development, distributed systems, 
 
 A Windows app that reads the screen and automates gameplay in Anime Adventures on Roblox.
 
-The desktop and command-line interfaces share a Python engine that plans runs, places units, and manages upgrades. The [image matcher](https://github.com/Jerrytd579/AA-CLI/blob/main/aa_cli/vision.py) marks a screen region as unknown when two matches score too closely to tell apart.
+The desktop and command-line interfaces share a Python engine that uses [OCR](https://github.com/Jerrytd579/AA-CLI/blob/main/aa_cli/vision/field.py) and [image matching](https://github.com/Jerrytd579/AA-CLI/blob/main/aa_cli/vision/templates.py) to interpret the screen. After each action, the engine checks what changed. For example, the [placement logic](https://github.com/Jerrytd579/AA-CLI/blob/main/aa_cli/gameplay/placement.py#L703-L719) checks that the unit count increased by one before saving a tower’s position for later upgrades.
 
-An [offline simulator](https://github.com/Jerrytd579/AA-CLI/blob/main/aa_cli/simulation.py) generates test scenarios, and [session replay](https://github.com/Jerrytd579/AA-CLI/blob/main/tests/test_recording.py) lets me reproduce screen recognition issues without running Roblox.
+I use an [offline simulator](https://github.com/Jerrytd579/AA-CLI/blob/main/aa_cli/offline/simulation.py) and [session replay](https://github.com/Jerrytd579/AA-CLI/blob/main/aa_cli/storage/recording.py) to test the engine and reproduce recognition errors without launching Roblox.
 
 ### [Slashplayed Touch](https://github.com/Jerrytd579/slashplayed)
 
