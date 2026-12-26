@@ -2,6 +2,19 @@
 
 I'm a software engineer interested in backend development, distributed systems, and computer vision. I like building automation tools and figuring out how to test them when the software they interact with changes.
 
+## Technical skills
+
+![Python, JavaScript, C++, C, Java, C#, Bash, React, Next.js, Node.js, Express, GraphQL, PostgreSQL, MongoDB, Redis, Git, GitHub Actions, Docker, Azure, Linux](https://skillicons.dev/icons?i=py,js,cpp,c,java,cs,bash,react,nextjs,nodejs,express,graphql,postgres,mongodb,redis,git,githubactions,docker,azure,linux&perline=10)
+
+| Area | Additional skills |
+| --- | --- |
+| Distributed systems & APIs | Erlang, gRPC, Protocol Buffers, REST |
+| Systems & parallel computing | TCP sockets, concurrency, OpenMP, MPI, virtualization with libvirt |
+| Computer vision | NumPy, Pillow, template matching, optical character recognition (RapidOCR) |
+| Desktop automation | Win32 API, Tkinter, prompt_toolkit |
+| Testing & performance | Python unittest, JUnit, offline simulation, session replay, benchmarking |
+| Modeling & game development | Agent-based modeling with NetLogo, Godot |
+
 ## Selected projects
 
 ### [AA-CLI](https://github.com/Jerrytd579/AA-CLI)
@@ -89,18 +102,3 @@ On a four-person team, I contributed to the initial interface mockup, prototyped
   My role on the team was to debug how units behaved during a feigned retreat, a maneuver intended to draw opponents out of formation.
 
 > Contact me for a project walkthrough or to request materials I can share under the course policies.
-
-## Technical skills
-
-| Area | Skills and technologies |
-| --- | --- |
-| Languages | Python, JavaScript, C++, C, Java, C#, Erlang, Bash |
-| Backend & APIs | Node.js, Express, REST, GraphQL, gRPC, Protocol Buffers |
-| Frontend | React, Next.js |
-| Computer vision | NumPy, Pillow, template matching, optical character recognition (RapidOCR) |
-| Desktop automation | Windows API (Win32), Tkinter, prompt_toolkit |
-| Databases & caching | PostgreSQL, MongoDB, Redis |
-| Systems & networking | Linux, TCP sockets, concurrent programming, OpenMP, MPI, libvirt |
-| Testing | Python unittest, JUnit, offline simulation, session replay, performance benchmarking |
-| Tools & delivery | Git, GitHub Actions, Docker, Azure |
-| Modeling & game development | Agent-based modeling with NetLogo, Godot |
