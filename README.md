@@ -1,6 +1,6 @@
 # Hi, I'm Jerry! 👋
 
-I'm a software engineer interested in backend development, distributed systems, and computer vision. I like building automation tools and figuring out how to test them when the software they interact with changes.
+I'm a software engineer interested in backend development, distributed systems, and computer vision. I like building automation tools and figuring out how to test them when the software they interact with changes. I enjoy building things, solving problems, and exploring new technologies. Here you'll find a mix of personal and academic projects I've worked on along the way.
 
 ## Technical skills
 
