@@ -4,20 +4,18 @@ I'm a software engineer interested in backend development, distributed systems, 
 
 ## Technical skills
 
-![Python, JavaScript, C++, C, Java, C#, Bash, React, Next.js, Node.js, Express, GraphQL, PostgreSQL, MongoDB, Redis, Git, GitHub Actions, Docker, Azure, Linux](https://skillicons.dev/icons?i=py,js,cpp,c,java,cs,bash,react,nextjs,nodejs,express,graphql,postgres,mongodb,redis,git,githubactions,docker,azure,linux&perline=10)
-
 | Area | Technologies & skills |
 | --- | --- |
-| Languages | Python, JavaScript, C++, C, Java, C#, Erlang, Bash |
-| Backend & APIs | Node.js, Express, REST, GraphQL, gRPC, Protocol Buffers |
-| Frontend | React, Next.js |
-| Databases & caching | PostgreSQL, MongoDB, Redis |
-| Computer vision | NumPy, Pillow, template matching, optical character recognition (RapidOCR) |
-| Systems & parallel computing | Linux, TCP sockets, concurrency, OpenMP, MPI, virtualization with libvirt |
-| Desktop automation | Win32 API, Tkinter, prompt_toolkit |
-| DevOps & cloud | Docker, Azure, Git, GitHub Actions |
-| Testing & performance | Unit testing (Python unittest, JUnit), regression testing, offline simulation, session replay, benchmarking |
-| Modeling & game development | Agent-based modeling with NetLogo, Godot |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-242938?style=flat-square&logo=python&logoColor=FFD43B) ![JavaScript](https://img.shields.io/badge/JavaScript-242938?style=flat-square&logo=javascript&logoColor=F7DF1E) ![C++](https://img.shields.io/badge/C%2B%2B-242938?style=flat-square&logo=cplusplus&logoColor=75B7F2) ![C](https://img.shields.io/badge/C-242938?style=flat-square&logo=c&logoColor=A8B9CC) ![Java](https://img.shields.io/badge/Java-242938?style=flat-square&logo=openjdk&logoColor=F89820) ![C#](https://img.shields.io/badge/C%23-242938?style=flat-square&logo=dotnet&logoColor=B994FF) ![Erlang](https://img.shields.io/badge/Erlang-242938?style=flat-square&logo=erlang&logoColor=FF6584) ![Bash](https://img.shields.io/badge/Bash-242938?style=flat-square&logo=gnubash&logoColor=77CC66) |
+| **Backend & APIs** | ![Node.js](https://img.shields.io/badge/Node.js-242938?style=flat-square&logo=nodedotjs&logoColor=83CD29) ![Express](https://img.shields.io/badge/Express-242938?style=flat-square&logo=express&logoColor=FFFFFF) ![REST](https://img.shields.io/badge/REST-242938?style=flat-square) ![GraphQL](https://img.shields.io/badge/GraphQL-242938?style=flat-square&logo=graphql&logoColor=FF60C9) ![gRPC](https://img.shields.io/badge/gRPC-242938?style=flat-square) ![Protocol Buffers](https://img.shields.io/badge/Protocol_Buffers-242938?style=flat-square) |
+| **Frontend** | ![React](https://img.shields.io/badge/React-242938?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-242938?style=flat-square&logo=nextdotjs&logoColor=FFFFFF) |
+| **Databases & caching** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-242938?style=flat-square&logo=postgresql&logoColor=80BDE8) ![MongoDB](https://img.shields.io/badge/MongoDB-242938?style=flat-square&logo=mongodb&logoColor=59C65A) ![Redis](https://img.shields.io/badge/Redis-242938?style=flat-square&logo=redis&logoColor=FF6259) |
+| **Computer vision** | ![NumPy](https://img.shields.io/badge/NumPy-242938?style=flat-square&logo=numpy&logoColor=55BDE9) ![Pillow](https://img.shields.io/badge/Pillow-242938?style=flat-square) ![RapidOCR](https://img.shields.io/badge/RapidOCR-242938?style=flat-square) ![Template matching](https://img.shields.io/badge/Template_matching-242938?style=flat-square) |
+| **Systems & parallelism** | ![Linux](https://img.shields.io/badge/Linux-242938?style=flat-square&logo=linux&logoColor=FCC624) ![TCP sockets](https://img.shields.io/badge/TCP_sockets-242938?style=flat-square) ![Concurrency](https://img.shields.io/badge/Concurrency-242938?style=flat-square) ![OpenMP](https://img.shields.io/badge/OpenMP-242938?style=flat-square) ![MPI](https://img.shields.io/badge/MPI-242938?style=flat-square) ![libvirt](https://img.shields.io/badge/libvirt-242938?style=flat-square) |
+| **Desktop automation** | ![Win32 API](https://img.shields.io/badge/Win32_API-242938?style=flat-square) ![Tkinter](https://img.shields.io/badge/Tkinter-242938?style=flat-square) ![prompt_toolkit](https://img.shields.io/badge/prompt__toolkit-242938?style=flat-square) |
+| **DevOps & cloud** | ![Docker](https://img.shields.io/badge/Docker-242938?style=flat-square&logo=docker&logoColor=39B9FF) ![Azure](https://img.shields.io/badge/Azure-242938?style=flat-square) ![Git](https://img.shields.io/badge/Git-242938?style=flat-square&logo=git&logoColor=FF6849) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-242938?style=flat-square&logo=githubactions&logoColor=59ACFF) |
+| **Testing & performance** | ![Python unittest](https://img.shields.io/badge/Python_unittest-242938?style=flat-square&logo=python&logoColor=FFD43B) ![JUnit](https://img.shields.io/badge/JUnit-242938?style=flat-square&logo=junit5&logoColor=54C985) ![Regression testing](https://img.shields.io/badge/Regression_testing-242938?style=flat-square) ![Offline simulation](https://img.shields.io/badge/Offline_simulation-242938?style=flat-square) ![Session replay](https://img.shields.io/badge/Session_replay-242938?style=flat-square) ![Benchmarking](https://img.shields.io/badge/Benchmarking-242938?style=flat-square) |
+| **Modeling & games** | ![NetLogo](https://img.shields.io/badge/NetLogo-242938?style=flat-square) ![Agent-based modeling](https://img.shields.io/badge/Agent--based_modeling-242938?style=flat-square) ![Godot](https://img.shields.io/badge/Godot-242938?style=flat-square&logo=godotengine&logoColor=77BBEF) |
 
 ## Selected projects
 
