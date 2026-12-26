@@ -1,10 +1,16 @@
 # Hi, I'm Jerry! 👋
 
-Software engineer interested in backend development, distributed systems, and performance engineering.
-I enjoy building things, solving problems, and exploring new technologies.
-Here you'll find a mix of personal and academic projects I've worked on along the way.
+I'm a software engineer interested in backend development, distributed systems, and computer vision. I like building automation tools and figuring out how to test them when the software they interact with changes.
 
 ## Selected projects
+
+### [AA-CLI](https://github.com/Jerrytd579/AA-CLI)
+
+A Windows app that reads the screen and automates gameplay in Anime Adventures on Roblox.
+
+The desktop and command-line interfaces share a Python engine that plans runs, places units, and manages upgrades. The [image matcher](https://github.com/Jerrytd579/AA-CLI/blob/main/aa_cli/vision.py) marks a screen region as unknown when two matches score too closely to tell apart.
+
+An [offline simulator](https://github.com/Jerrytd579/AA-CLI/blob/main/aa_cli/simulation.py) generates test scenarios, and [session replay](https://github.com/Jerrytd579/AA-CLI/blob/main/tests/test_recording.py) lets me reproduce screen recognition issues without running Roblox.
 
 ### [Slashplayed Touch](https://github.com/Jerrytd579/slashplayed) · Open-source fork
 
@@ -89,7 +95,10 @@ On a four-person team, I contributed to the initial interface mockup, prototyped
 | Languages | Python, JavaScript, C++, C, Java, C#, Erlang, Bash |
 | Backend & APIs | Node.js, Express, REST, GraphQL, gRPC, Protocol Buffers |
 | Frontend | React, Next.js |
+| Computer vision | NumPy, Pillow, template matching, optical character recognition (RapidOCR) |
+| Desktop automation | Windows API (Win32), Tkinter, prompt_toolkit |
 | Databases & caching | PostgreSQL, MongoDB, Redis |
 | Systems & networking | Linux, TCP sockets, concurrent programming, OpenMP, MPI, libvirt |
-| Testing & delivery | Unit testing (Python unittest, JUnit), performance benchmarking, Git, GitHub Actions, Docker, Azure |
+| Testing | Python unittest, JUnit, offline simulation, session replay, performance benchmarking |
+| Tools & delivery | Git, GitHub Actions, Docker, Azure |
 | Modeling & game development | Agent-based modeling with NetLogo, Godot |
