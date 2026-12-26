@@ -6,13 +6,17 @@ I'm a software engineer interested in backend development, distributed systems, 
 
 ![Python, JavaScript, C++, C, Java, C#, Bash, React, Next.js, Node.js, Express, GraphQL, PostgreSQL, MongoDB, Redis, Git, GitHub Actions, Docker, Azure, Linux](https://skillicons.dev/icons?i=py,js,cpp,c,java,cs,bash,react,nextjs,nodejs,express,graphql,postgres,mongodb,redis,git,githubactions,docker,azure,linux&perline=10)
 
-| Area | Additional skills |
+| Area | Technologies & skills |
 | --- | --- |
-| Distributed systems & APIs | Erlang, gRPC, Protocol Buffers, REST |
-| Systems & parallel computing | TCP sockets, concurrency, OpenMP, MPI, virtualization with libvirt |
+| Languages | Python, JavaScript, C++, C, Java, C#, Erlang, Bash |
+| Backend & APIs | Node.js, Express, REST, GraphQL, gRPC, Protocol Buffers |
+| Frontend | React, Next.js |
+| Databases & caching | PostgreSQL, MongoDB, Redis |
 | Computer vision | NumPy, Pillow, template matching, optical character recognition (RapidOCR) |
+| Systems & parallel computing | Linux, TCP sockets, concurrency, OpenMP, MPI, virtualization with libvirt |
 | Desktop automation | Win32 API, Tkinter, prompt_toolkit |
-| Testing & performance | Python unittest, JUnit, offline simulation, session replay, benchmarking |
+| DevOps & cloud | Docker, Azure, Git, GitHub Actions |
+| Testing & performance | Unit testing (Python unittest, JUnit), regression testing, offline simulation, session replay, benchmarking |
 | Modeling & game development | Agent-based modeling with NetLogo, Godot |
 
 ## Selected projects
