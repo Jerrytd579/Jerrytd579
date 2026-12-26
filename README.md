@@ -12,7 +12,7 @@ The desktop and command-line interfaces share a Python engine that plans runs, p
 
 An [offline simulator](https://github.com/Jerrytd579/AA-CLI/blob/main/aa_cli/simulation.py) generates test scenarios, and [session replay](https://github.com/Jerrytd579/AA-CLI/blob/main/tests/test_recording.py) lets me reproduce screen recognition issues without running Roblox.
 
-### [Slashplayed Touch](https://github.com/Jerrytd579/slashplayed) · Open-source fork
+### [Slashplayed Touch](https://github.com/Jerrytd579/slashplayed)
 
 World of Warcraft running on iOS.
 
