@@ -52,31 +52,35 @@ A dashboard for comparing 30-day and 60-day conversion rates across selected dat
 
 On a four-person team, I contributed to the initial interface mockup, prototyped Shopify API requests, and helped connect the order processing backend to the React and Next.js dashboard.
 
-### Systems and parallel computing
+### Distributed systems
+
+- **Distributed MapReduce framework (C++, gRPC, Protocol Buffers, Docker)**  
+  A framework that splits text files across workers and groups intermediate results by key for processing.  
+  I split input files at line boundaries, used key hashes to route related records to the same reducer, and implemented the worker loops that run map and reduce tasks.
 
 - **Distributed file system (C++, gRPC, Protocol Buffers)**  
   A file service that keeps shared files in sync across multiple clients.  
   I implemented file transfers and asynchronous updates across clients. Per-file write locks coordinate competing writers, and checksum comparisons avoid redundant transfers.
 
+- **Distributed price aggregation service (C++, gRPC, Protocol Buffers)**  
+  A service that queries multiple vendors in parallel and returns their prices for a product in one response.  
+  I adapted an open-source thread pool to limit concurrent work and helped replace blocking vendor requests with asynchronous gRPC calls.
+
+### Systems and parallel computing
+
 - **Virtual machine memory scheduler (C, libvirt)**  
   A scheduler that redistributes memory among virtual machines on the same host.  
   I used libvirt to monitor each guest’s memory use and adjust its allocation while keeping memory in reserve for the host.
 
-- **Parallel computing (C, OpenMP, MPI)**  
+- **Parallel synchronization barriers (C, OpenMP, MPI)**  
   A set of benchmarks comparing how threads and processes wait for one another at synchronization points.  
   I implemented and benchmarked synchronization barriers for threads and processes, then combined both approaches to coordinate work across machines.
-
-### Networking and concurrency
 
 - **Multi-room chat server (Erlang)**  
   A chat service where users can join multiple rooms under one nickname.  
   I used message passing to coordinate separate chatroom processes. The server rejects duplicate nicknames and propagates name changes to every room a user has joined.
 
-- **TCP chat client (C, POSIX sockets)**  
-  A terminal app for sending and receiving messages over a TCP connection.  
-  I co-developed the client and used `select()` to monitor keyboard input and the network socket so incoming messages appear while the user types.
-
-### Web development and testing
+### Full-stack development
 
 - **Stevens Esports Dashboard (Node.js, Express, MongoDB)**  
   A dashboard for Stevens Esports organizers to manage team rosters and match schedules.  
@@ -85,14 +89,6 @@ On a four-person team, I contributed to the initial interface mockup, prototyped
 - **HeaReal (Node.js, Express, Redis, Last.fm)**  
   A social app where people can discover music, share tracks, and like posts.  
   I wrote API routes to look up tracks, albums, and artists on Last.fm and added Redis caching for repeat album and artist requests.
-
-- **Web authentication (Node.js, Express, bcrypt)**  
-  A login system that limits access to a private page to signed-in users.  
-  I implemented password verification with bcrypt and session handling for login and logout.
-
-- **Family tree validation (Python, unittest)**  
-  A tool that checks family trees for inconsistent dates and relationships.  
-  I contributed automated tests for GEDCOM records, including checks for marriages dated before a person’s birth.
 
 ### Agent-based modeling
 
