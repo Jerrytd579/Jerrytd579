@@ -27,6 +27,14 @@ I used [OpenCV](https://github.com/Jerrytd579/CPP_Tracker/blob/main/cpp_tracker/
 
 I tested the tracker on a [90-second simulation](https://github.com/Jerrytd579/CPP_Tracker/blob/main/tools/generate_demo.py) with known crossing times. It identified [all seven visits in order](https://github.com/Jerrytd579/CPP_Tracker/blob/main/VALIDATION.md#independent-synthetic-video-comparison) and timed each crossing to within one frame.
 
+### [Walk Hoboken](https://github.com/Jerrytd579/walk-hoboken)
+
+A browser-based 3D walking simulator for exploring Hoboken and the Stevens Institute of Technology, built with TypeScript, Three.js, and real-world map data.
+
+Building on [Danno's Jetpack City](https://github.com/dannomayernotabot/jetpack-city), I added a [first-person walking controller](https://github.com/Jerrytd579/walk-hoboken/blob/main/src/walk.ts) with collision detection, curb traversal, and jumping. I also developed a [route guidance system](https://github.com/Jerrytd579/walk-hoboken/blob/main/src/walk-route.ts) that projects the player's position onto a geographic route to calculate upcoming turns and remaining walking distance.
+
+The long-term goal is to create an interactive virtual campus tour that helps prospective and incoming Stevens students familiarize themselves with campus, local landmarks, and surrounding neighborhoods.
+
 ### [AA-CLI](https://github.com/Jerrytd579/AA-CLI)
 
 A Windows app that reads the screen and automates gameplay in Anime Adventures on Roblox.
